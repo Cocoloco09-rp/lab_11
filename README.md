@@ -4,9 +4,9 @@
 
 ## Identificación (completa antes del primer ejercicio)
 
-- **Nombre y apellido:**
-- **Fecha:**
-- **URL del repositorio:**
+- **Nombre y apellido: Ricardo pereira
+- **Fecha:** 24/11
+- **URL del repositorio:** https://github.com/Cocoloco09-rp/lab_11
 
 ## Objetivos
 
